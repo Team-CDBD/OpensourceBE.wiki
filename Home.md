@@ -26,6 +26,7 @@
 ## 팀 소개
 
 | 이름 | 역할 | GitHub |
+|--------|--------------------------------------|--------|
 | 최현호 | 총괄 및 설계 | [@CASY82](https://github.com/CASY82) |
 | 김한석 | 카프카 이벤트 Consume(?) | [@gkstjr](https://github.com/gkstjr) |
 | 박준모 | 프론트 개발, (?) | [@momoJune](https://github.com/momoJune) |

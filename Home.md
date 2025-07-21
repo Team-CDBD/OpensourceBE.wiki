@@ -4,7 +4,7 @@
 
 ---
 
-## 위키 목차
+## 목차
 
 - [프로젝트 개요](./Project-Overview)
 - [아키텍처 설계](./Architecture)
@@ -42,4 +42,3 @@
 - React  
 - Docker 
 - Kafka
--
